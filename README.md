@@ -23,6 +23,11 @@ Shizuku 是讓 ZukuLock 能夠執行系統休眠指令的工具。先安裝 Shiz
 3. 進入系統的「無線偵錯」頁面，點「使用配對碼配對裝置」。在 **Shizuku 通知**中輸入系統顯示的六位數配對碼。
 4. 配對成功後回到 Shizuku，點「啟動」，確認首頁顯示服務正在執行。配對通常只需做一次。手機重開機後，請先確認服務狀態，必要時再點「啟動」。
 
+#### 關閉無線偵錯與切換 Wi-Fi
+
+- **Shizuku 啟動後，可以試著只關閉「無線偵錯」。** 關閉後點一次「鎖定螢幕」。只要 Shizuku 仍在執行，就能繼續鎖屏。若服務已停止，請連回信任的 Wi-Fi，重新開啟無線偵錯，再到 Shizuku 點「啟動」。
+- **換 Wi-Fi 時，如果系統詢問是否允許在這個網路上使用無線偵錯，選「取消」仍可正常上網。** 只有在信任這個網路，而且需要用它啟動 Shizuku 時，才選「允許」。
+
 ### Android 7～10：用電腦透過 USB 啟動
 
 1. 電腦下載並解壓縮 Android SDK Platform-Tools。手機在「開發人員選項」開啟「USB 偵錯」，用 USB 線連接電腦。[Google 官方 Platform-Tools 下載頁](https://developer.android.com/tools/releases/platform-tools)
