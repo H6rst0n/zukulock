@@ -5,14 +5,14 @@ plugins {
 
 android {
     namespace = "com.tiendnm.zukulock"
-    compileSdk = 34
+    compileSdk = 35
 
     defaultConfig {
-        applicationId = "com.tiendnm.zukulock"
+        applicationId = "io.github.h6rst0n.zukulock"
         minSdk = 24
         targetSdk = 34
-        versionCode = 2
-        versionName = "1.0.1"
+        versionCode = 3
+        versionName = "1.1.0"
         testInstrumentationRunner = "androidx.test.runner.AndroidJUnitRunner"
     }
 

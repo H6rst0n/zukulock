@@ -1,3 +1,10 @@
 <resources>
-    <string name="app_name">Screen Lock</string>
+    <string name="app_name">ZukuLock QS</string>
+    <string name="tile_label">Lock screen</string>
+    <string name="start_shizuku">Start Shizuku, then tap again.</string>
+    <string name="update_shizuku">Update Shizuku to version 11 or later.</string>
+    <string name="grant_in_manager">Open Shizuku and allow ZukuLock QS under Authorized applications.</string>
+    <string name="open_from_launcher">Tap the ZukuLock QS app icon once to authorize Shizuku.</string>
+    <string name="tap_after_grant">After granting permission, tap the lock button again.</string>
+    <string name="sleep_failed">Could not turn off the screen. Check Shizuku and try again.</string>
 </resources>

@@ -1,0 +1,10 @@
+<resources>
+    <string name="app_name">ZukuLock 快速鎖屏</string>
+    <string name="tile_label">鎖定螢幕</string>
+    <string name="start_shizuku">請先啟動 Shizuku，再點一次鎖屏。</string>
+    <string name="update_shizuku">請將 Shizuku 更新至第 11 版或更新版本。</string>
+    <string name="grant_in_manager">請開啟 Shizuku，在「已授權的應用程式」中允許「ZukuLock 快速鎖屏」。</string>
+    <string name="open_from_launcher">請先點桌面的「ZukuLock 快速鎖屏」圖示，完成 Shizuku 授權。</string>
+    <string name="tap_after_grant">授權完成後，再點一次鎖屏。</string>
+    <string name="sleep_failed">螢幕休眠失敗，請確認 Shizuku 狀態後再試一次。</string>
+</resources>

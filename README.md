@@ -1,115 +1,24 @@
-# ZukuLock
+# ZukuLock 快速鎖屏
 
-[<img src="https://img.shields.io/endpoint?url=https://apt.izzysoft.de/fdroid/api/v1/shield/com.tiendnm.zukulock&label=Zukulock&cacheSeconds=86400" alt="version">](https://apt.izzysoft.de/fdroid/index/apk/com.tiendnm.zukulock) [<img src="https://shields.rbtlog.dev/simple/com.tiendnm.zukulock" alt="RB shield">](https://shields.rbtlog.dev/com.tiendnm.zukulock)
+從 Android 桌面點一下圖示，或從快速設定點「鎖定螢幕」，即可透過 Shizuku 關閉螢幕。兩個入口都送出 Android 的 `KEYCODE_SLEEP`，連點也只會要求休眠。成功時沒有額外的操作畫面。
 
+這是 H6rst0n 維護的衍生版。原作由 Đỗ Ngọc Minh Tiến 開發，沿用 MIT 授權及原始提交歷史。[原作者的 ZukuLock](https://github.com/tiendnm/zukulock) · [MIT 授權](LICENSE)
 
-[![IzzyOnDroid](assets/IzzyOnDroid2.png)](https://apt.izzysoft.de/fdroid/index/apk/com.tiendnm.zukulock)
+## 在 Pixel 上使用
 
+1. 安裝本版 APK。套件名稱為 `io.github.h6rst0n.zukulock`，可以與原版一起安裝。
+2. 確認 Shizuku 正在執行，再點桌面上的「ZukuLock 快速鎖屏」。第一次使用請允許 Shizuku 授權，授權後再點一次即可關閉螢幕。
+3. 從螢幕頂端下拉兩次，點鉛筆編輯快速設定。在可新增的按鈕中找到「鎖定螢幕」，加入常用面板。
+4. 日後直接點該按鈕即可。若手機重開機，請先確認 Shizuku 已重新啟動。
 
+Android 7.0 以上適用，需 Shizuku v11 或更新版本。App 不申請網路、無障礙或裝置管理員權限。螢幕關閉後的鎖定時間與解鎖方式由手機的安全性設定決定。Taiwan Pay 相容性需在實機確認。
 
-## Introduction
+## 從原始碼編譯
 
+使用 JDK 17、Android SDK Platform 35 和 Build Tools 34.0.0。專案隨附 Gradle Wrapper。
 
+```sh
+./gradlew assembleDebug lintRelease
+```
 
-**ZukuLock** is a lightweight Android application that allows you to quickly toggle the screen on or off with a single tap. The app utilizes **Shizuku** to execute the `input keyevent 26` command, mimicking the physical power button. This is particularly useful for reducing wear and tear on your power button or adding convenience to screen control.
-
-
-
-This app was initially designed for **Google Pixel devices**, which lack the **double-tap-to-lock** feature. Most screen lock apps require **Accessibility permissions**, but enabling Accessibility can lead to certain banking apps in Vietnam (and possibly others globally) blocking access for security reasons. **ZukuLock** offers a workaround by avoiding Accessibility permissions, allowing you to use banking apps seamlessly.
-
-
-
-----------
-
-
-
-## Key Features
-
-
-
--  **Quick Screen Toggle**: Acts as a virtual power button.
-
--  **Shizuku Integration**: Leverages system-level permissions without requiring root access.
-
--  **No UI Interruption**: Simply tap the app icon to execute the action without launching any additional windows.
-
--  **Customizable Gestures**: Works with launchers like **Lawnchair** or **Nova Launcher** to enable double-tap gestures for locking the screen.
-
-
-
-----------
-
-
-
-## Requirements
-
-
-
--  **Android 7.0 or higher**.
-
--  **Shizuku** must be installed and properly configured before use.
-
-
-
-----------
-
-
-
-## How to Use
-
-
-
-1. Install the ZukuLock application.
-
-2. Ensure **Shizuku** is running and the app has been granted permissions.
-
-3. Tap the app icon to toggle the screen on or off.
-
-4. For double-tap-to-lock gestures, use launchers like **Lawnchair** or **Nova Launcher** to map the gesture to open ZukuLock.
-
-
-
-----------
-
-
-
-## Notes
-
-
-
-- This app does not require root access but relies on **Shizuku** for executing system commands.
-
-- The screen toggle functionality is implemented using the `adb shell input keyevent 26` command.
-
-- Avoids the need for Accessibility permissions, enabling smooth use of banking apps that restrict access when Accessibility is enabled.
-
-
-
-----------
-
-
-
-## Contribution
-
-
-
-If you have ideas or want to contribute to improving the app, feel free to provide feedback or open a pull request on this repository.
-
-
-
-----------
-
-
-
-## Contact
-
-
-
-For any questions or support, please reach out via email: [tien.dnm@outlook.com].
-
-
-----------
-
-## License
-
-This project is licensed under the [MIT License](LICENSE).
+Windows 可使用 `gradlew.bat assembleDebug lintRelease`。測試版位於 `app/build/outputs/apk/debug/app-debug.apk`。若要製作發行版，執行 `assembleRelease`，再用自己的金鑰簽署 APK。同一套件後續更新需使用相同的簽署金鑰。
